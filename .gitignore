@@ -1,0 +1,5 @@
+.idea/
+*.ogg
+__pycache__/
+*.pyc
+.env

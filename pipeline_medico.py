@@ -10,7 +10,6 @@ from google import genai
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
-# Inicializar os clientes com o novo padrão
 client_openai = OpenAI(api_key=OPENAI_API_KEY)
 client_gemini = genai.Client(api_key=GEMINI_API_KEY)
 
@@ -38,7 +37,7 @@ def executar_pipeline(caminho_audio):
     # ==========================================
     print("\n[3] A extrair entidades médicas com o Gemini...")
 
-    # Prompt estruturado: O "cérebro" do seu TCC
+    # Prompt estruturado:
     prompt_sistema = f"""
     Você é um assistente médico especialista em extração de dados.
     Leia a transcrição bruta de uma consulta médica abaixo e extraia as seguintes informações:
@@ -54,7 +53,7 @@ def executar_pipeline(caminho_audio):
     "{texto_bruto}"
     """
 
-    # Chamada com o modelo correto que descobrimos
+    # Chamada com o modelo
     resposta = client_gemini.models.generate_content(
         model='gemini-3.6-flash',
         contents=prompt_sistema,
@@ -83,7 +82,6 @@ def executar_pipeline(caminho_audio):
 
 # Executar o script
 if __name__ == "__main__":
-    # Mantive o ficheiro que gravou no formato correto
     arquivo_teste = "AudioTeste1.ogg"
 
     if os.path.exists(arquivo_teste):

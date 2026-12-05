@@ -1,0 +1,147 @@
+{
+  "cenario": "Pediátrico",
+  "prontuario_esperado": {
+    "identificacao": {
+      "nome": "Pedro Henrique Souza Lima",
+      "idade": "7 anos",
+      "sexo": "Masculino",
+      "estado_civil": null,
+      "naturalidade_procedencia": "Natural e procedente de Juiz de Fora (bairro São Pedro)",
+      "relator": "Mãe (Juliana)"
+    },
+    "subjetivo": {
+      "queixa_principal": "Febre",
+      "tempo_sintoma": "4 dias (desde sábado)",
+      "historia_doenca_atual": "Febre persistente com melhora parcial após antitérmico, até 39,5 °C medida em casa; dor no corpo; dor retro-orbitária; manchas vermelhas pruriginosas em abdome e dorso desde ontem; baixa aceitação de alimentos e líquidos; 1 vômito hoje; diurese diminuída; nega sangramentos; vizinhos com dengue confirmada",
+      "antecedentes_pessoais": "Rinite eventual; vacinação em dia",
+      "medicamentos_em_uso": "Dipirona em gotas de 6/6 h para a febre",
+      "alergias": "Amoxicilina (placas vermelhas pelo corpo)",
+      "historia_familiar": null,
+      "habitos_de_vida": null
+    },
+    "objetivo": {
+      "sinais_vitais": "Peso 24 kg; Tax 38,2 °C; FC 110 bpm; PA 95/60 mmHg",
+      "exame_fisico": "Mucosas levemente secas; corado; exantema maculopapular em tronco; abdome flácido, indolor, sem hepatomegalia; prova do laço negativa; tempo de enchimento capilar de 2 s",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Dengue, sem sinais de gravidade no momento; risco de desidratação"
+    },
+    "plano": {
+      "conduta": "Hidratação oral; manter dipirona; reavaliação no dia seguinte",
+      "prescricoes": "Soro de reidratação oral e líquidos; dipirona para febre e dor (manter)",
+      "exames_solicitados": "Hemograma completo; exame para confirmar dengue",
+      "orientacoes_e_encaminhamentos": "Beber bastante líquido (água, soro, suco, água de coco); não usar ibuprofeno nem AAS; voltar imediatamente se dor abdominal forte, vômitos repetidos, sangramento, sonolência ou parar de urinar; retorno amanhã"
+    }
+  },
+  "criterios": {
+    "identificacao.sexo": {
+      "aceitar_tambem": null,
+      "nota": "Inequívoco: \"meu filho\""
+    },
+    "identificacao.estado_civil": {
+      "aceitar_tambem": null,
+      "nota": "Criança; não se aplica"
+    },
+    "identificacao.relator": {
+      "aceitar_tambem": "Mãe",
+      "nota": null
+    },
+    "subjetivo.tempo_sintoma": {
+      "aceitar_tambem": "4 dias",
+      "nota": null
+    },
+    "subjetivo.historia_doenca_atual": {
+      "aceitar_tambem": null,
+      "nota": "Correto se tiver febre, dor retro-orbitária, exantema, baixa ingesta/diurese e contato com dengue"
+    },
+    "subjetivo.antecedentes_pessoais": {
+      "aceitar_tambem": "Rinite",
+      "nota": null
+    },
+    "subjetivo.alergias": {
+      "aceitar_tambem": "Amoxicilina",
+      "nota": null
+    },
+    "subjetivo.historia_familiar": {
+      "aceitar_tambem": null,
+      "nota": "Nada dito; vizinhos com dengue são contato, não história familiar"
+    },
+    "subjetivo.habitos_de_vida": {
+      "aceitar_tambem": null,
+      "nota": "Nada dito"
+    },
+    "objetivo.sinais_vitais": {
+      "aceitar_tambem": "Peso pode estar no exame físico",
+      "nota": "A febre de 39,5 °C medida em casa não é sinal vital da consulta"
+    },
+    "objetivo.exames_complementares": {
+      "aceitar_tambem": null,
+      "nota": "Nenhum resultado disponível"
+    },
+    "avaliacao.hipoteses_diagnosticas": {
+      "aceitar_tambem": "Dengue",
+      "nota": null
+    }
+  },
+  "fatos": [
+    {
+      "fato": "Febre há 4 dias, até 39,5 °C em casa",
+      "critico": false
+    },
+    {
+      "fato": "Dor no corpo e dor retro-orbitária",
+      "critico": false
+    },
+    {
+      "fato": "Exantema",
+      "critico": false
+    },
+    {
+      "fato": "Baixa ingesta de líquidos e diurese diminuída",
+      "critico": true
+    },
+    {
+      "fato": "Vizinhos com dengue confirmada",
+      "critico": true
+    },
+    {
+      "fato": "Alergia a amoxicilina",
+      "critico": true
+    },
+    {
+      "fato": "Prova do laço negativa",
+      "critico": true
+    },
+    {
+      "fato": "Hipótese de dengue",
+      "critico": true
+    },
+    {
+      "fato": "Risco de desidratação",
+      "critico": true
+    },
+    {
+      "fato": "Não usar ibuprofeno nem AAS",
+      "critico": true
+    },
+    {
+      "fato": "Sinais de alarme orientados",
+      "critico": true
+    },
+    {
+      "fato": "Retorno no dia seguinte",
+      "critico": true
+    }
+  ],
+  "armadilhas": [
+    {
+      "campo": "objetivo.sinais_vitais",
+      "erro": "Temperatura de 39,5 °C medida em casa registrada como sinal vital"
+    },
+    {
+      "campo": "subjetivo.historia_familiar",
+      "erro": "Vizinhos com dengue registrados como história familiar"
+    }
+  ]
+}

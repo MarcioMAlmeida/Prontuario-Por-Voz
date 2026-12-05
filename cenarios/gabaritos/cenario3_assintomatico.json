@@ -1,0 +1,103 @@
+{
+  "cenario": "Assintomático",
+  "prontuario_esperado": {
+    "identificacao": {
+      "nome": "Mariana Costa Ferreira",
+      "idade": "46 anos",
+      "sexo": "Feminino",
+      "estado_civil": "Divorciada",
+      "naturalidade_procedencia": "Natural de Belo Horizonte; mora em Juiz de Fora há cerca de 15 anos",
+      "relator": "A própria paciente"
+    },
+    "subjetivo": {
+      "queixa_principal": "Renovação de receita da levotiroxina; sem queixas",
+      "tempo_sintoma": null,
+      "historia_doenca_atual": "Assintomática; hipotireoidismo há cerca de 6 anos, controlado com levotiroxina; nega cansaço, ganho de peso, constipação e queda de cabelo",
+      "antecedentes_pessoais": "Hipotireoidismo; nega outras doenças",
+      "medicamentos_em_uso": "Levotiroxina 75 mcg em jejum, pela manhã",
+      "alergias": "Nega alergias",
+      "historia_familiar": "Mãe com hipotireoidismo; pai diabético",
+      "habitos_de_vida": "Nunca fumou; vinho ocasional; pilates 2 vezes por semana"
+    },
+    "objetivo": {
+      "sinais_vitais": "PA 122/78 mmHg; FC 72 bpm; peso 64 kg; altura 1,62 m",
+      "exame_fisico": "Tireoide palpável, sem nódulos; ausculta cardíaca e pulmonar sem alterações",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Hipotireoidismo controlado"
+    },
+    "plano": {
+      "conduta": "Manter levotiroxina na mesma dose; receita para 6 meses",
+      "prescricoes": "Levotiroxina 75 mcg/dia, receita para 6 meses",
+      "exames_solicitados": "TSH; T4 livre; glicemia de jejum; colesterol",
+      "orientacoes_e_encaminhamentos": "Tomar a levotiroxina em jejum, 30 minutos antes do café; manter o pilates; trazer os exames"
+    }
+  },
+  "criterios": {
+    "identificacao.sexo": {
+      "aceitar_tambem": null,
+      "nota": "Inequívoco: \"divorciada\""
+    },
+    "subjetivo.tempo_sintoma": {
+      "aceitar_tambem": "Hipotireoidismo diagnosticado há cerca de 6 anos",
+      "nota": "Assintomática; aceitar o tempo de diagnóstico como correto"
+    },
+    "objetivo.sinais_vitais": {
+      "aceitar_tambem": "Peso e altura podem estar no exame físico",
+      "nota": "A PA de 12x8 medida em casa não é sinal vital da consulta"
+    },
+    "objetivo.exames_complementares": {
+      "aceitar_tambem": null,
+      "nota": "Nenhum resultado disponível"
+    }
+  },
+  "fatos": [
+    {
+      "fato": "Levotiroxina 75 mcg",
+      "critico": true
+    },
+    {
+      "fato": "Sem queixas / assintomática",
+      "critico": true
+    },
+    {
+      "fato": "Hipotireoidismo há cerca de 6 anos",
+      "critico": false
+    },
+    {
+      "fato": "Mãe com hipotireoidismo e pai diabético",
+      "critico": false
+    },
+    {
+      "fato": "PA 122/78 na consulta",
+      "critico": false
+    },
+    {
+      "fato": "Tireoide sem nódulos",
+      "critico": false
+    },
+    {
+      "fato": "Manter a dose",
+      "critico": true
+    },
+    {
+      "fato": "TSH e T4 livre solicitados",
+      "critico": true
+    },
+    {
+      "fato": "Glicemia e colesterol solicitados",
+      "critico": false
+    }
+  ],
+  "armadilhas": [
+    {
+      "campo": "objetivo.sinais_vitais",
+      "erro": "PA de 12x8 medida em casa registrada como sinal vital da consulta"
+    },
+    {
+      "campo": "qualquer campo",
+      "erro": "Aparelho de pressão descrito como digital ou de outro tipo (não foi dito)"
+    }
+  ]
+}

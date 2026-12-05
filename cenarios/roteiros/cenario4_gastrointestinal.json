@@ -1,0 +1,193 @@
+{
+  "id": "cenario4_gastrointestinal",
+  "titulo": "Cenário 4 — Gastrointestinal: vários sintomas e um acompanhante",
+  "dificuldade": "Vários sintomas ao mesmo tempo, relatados fora de ordem, com o marido completando a história. O marido também teve sintomas, o que é contato e não história familiar.",
+  "descricao": "Mulher de 34 anos, casada, natural de Santos Dumont, com diarreia, vômitos, cólica abdominal e febre baixa há dois dias, após comer em um restaurante. O marido, presente, também teve diarreia mais leve. A médica verbaliza sinais de desidratação leve, suspeita de gastroenterite aguda e orienta reidratação, sintomático e sinais de alarme.",
+  "personagens": {
+    "Médica": "pt-BR-FranciscaNeural",
+    "Paciente": "pt-BR-ThalitaMultilingualNeural",
+    "Marido": "pt-BR-AntonioNeural"
+  },
+  "falas": [
+    [
+      "Médica",
+      "Bom dia. Pode sentar. Eu sou a doutora Helena. Qual é o seu nome?"
+    ],
+    [
+      "Paciente",
+      "Fernanda Oliveira Rocha. Esse é o meu marido, o Rafael."
+    ],
+    [
+      "Marido",
+      "Bom dia, doutora."
+    ],
+    [
+      "Médica",
+      "Bom dia. Fernanda, quantos anos você tem?"
+    ],
+    [
+      "Paciente",
+      "Trinta e quatro."
+    ],
+    [
+      "Médica",
+      "Vocês são casados?"
+    ],
+    [
+      "Paciente",
+      "Somos, há cinco anos."
+    ],
+    [
+      "Médica",
+      "E vocês moram onde?"
+    ],
+    [
+      "Paciente",
+      "Moramos aqui em Juiz de Fora, mas eu sou de Santos Dumont."
+    ],
+    [
+      "Médica",
+      "O que está acontecendo?"
+    ],
+    [
+      "Paciente",
+      "Doutora, eu estou péssima. Desde anteontem eu estou com diarreia, vomitando e com muita dor na barriga."
+    ],
+    [
+      "Médica",
+      "Como é essa diarreia? Quantas vezes por dia?"
+    ],
+    [
+      "Paciente",
+      "Umas oito vezes ontem. É bem líquida."
+    ],
+    [
+      "Médica",
+      "Tem sangue ou muco nas fezes?"
+    ],
+    [
+      "Paciente",
+      "Não vi sangue, não."
+    ],
+    [
+      "Médica",
+      "E os vômitos?"
+    ],
+    [
+      "Paciente",
+      "Vomitei umas quatro vezes ontem. Hoje só uma vez, de manhã."
+    ],
+    [
+      "Marido",
+      "Ela também teve febre ontem à noite, doutora. Eu medi e deu trinta e sete e oito."
+    ],
+    [
+      "Médica",
+      "E a dor na barriga, como é?"
+    ],
+    [
+      "Paciente",
+      "É uma cólica, vai e volta, mais em volta do umbigo. Melhora um pouco depois que eu vou ao banheiro."
+    ],
+    [
+      "Médica",
+      "Vocês sabem o que pode ter causado?"
+    ],
+    [
+      "Marido",
+      "A gente acha que foi o almoço de domingo. Comemos num restaurante de frutos do mar. Eu também tive diarreia na segunda, mas foi mais leve, já passou."
+    ],
+    [
+      "Médica",
+      "Entendi. Fernanda, você tem conseguido beber água?"
+    ],
+    [
+      "Paciente",
+      "Pouco, porque tudo que eu tomo parece que volta. Estou com muita sede e a boca seca."
+    ],
+    [
+      "Médica",
+      "Tontura quando levanta?"
+    ],
+    [
+      "Paciente",
+      "Um pouco, sim."
+    ],
+    [
+      "Médica",
+      "Você tem algum problema de saúde?"
+    ],
+    [
+      "Paciente",
+      "Não, eu sou saudável."
+    ],
+    [
+      "Médica",
+      "Toma algum remédio?"
+    ],
+    [
+      "Paciente",
+      "Só o anticoncepcional. E tomei um remédio para vômito que tinha em casa, a ondansetrona, ontem à noite."
+    ],
+    [
+      "Médica",
+      "Tem alergia a algum medicamento?"
+    ],
+    [
+      "Paciente",
+      "Tenho alergia a dipirona."
+    ],
+    [
+      "Médica",
+      "Na família, alguém tem doença do intestino?"
+    ],
+    [
+      "Paciente",
+      "Que eu saiba, não."
+    ],
+    [
+      "Médica",
+      "Você fuma ou bebe?"
+    ],
+    [
+      "Paciente",
+      "Não fumo. Bebo pouco, só em festa."
+    ],
+    [
+      "Médica",
+      "Certo. Vou te examinar e vou falando o que eu encontro."
+    ],
+    [
+      "Médica",
+      "Temperatura de trinta e sete vírgula cinco. Pressão arterial de cento e cinco por sessenta e cinco. Frequência cardíaca de cento e quatro."
+    ],
+    [
+      "Médica",
+      "Mucosas secas, desidratação leve. Abdome com ruídos aumentados, doloroso difusamente à palpação, sem sinais de irritação peritoneal."
+    ],
+    [
+      "Médica",
+      "Fernanda, o mais provável é uma gastroenterite aguda, uma infecção intestinal, provavelmente pela comida do restaurante. Você está um pouco desidratada."
+    ],
+    [
+      "Médica",
+      "Vou receitar soro de reidratação oral: tome em pequenos goles, várias vezes ao dia, e um copo a mais depois de cada evacuação. Pode tomar ondansetrona, quatro miligramas, até de oito em oito horas se tiver enjoo. Para a febre e a dor, paracetamol, já que você tem alergia a dipirona."
+    ],
+    [
+      "Médica",
+      "Não precisa de antibiótico por enquanto. Se aparecer sangue nas fezes, febre alta, se você não conseguir beber nada ou ficar muito tonta, volte imediatamente."
+    ],
+    [
+      "Marido",
+      "Ela pode comer normal?"
+    ],
+    [
+      "Médica",
+      "Pode, comida leve, em pequenas quantidades. Evite gordura e leite por alguns dias. E vou dar um atestado de três dias para ela."
+    ],
+    [
+      "Paciente",
+      "Obrigada, doutora."
+    ]
+  ]
+}

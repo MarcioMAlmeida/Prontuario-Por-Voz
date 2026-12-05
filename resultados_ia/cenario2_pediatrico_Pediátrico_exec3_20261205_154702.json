@@ -1,0 +1,80 @@
+{
+  "metricas": {
+    "data_hora": "2026-12-05T15:47:02",
+    "arquivo": "cenario2_pediatrico.mp3",
+    "cenario": "Pediátrico",
+    "execucao": 3,
+    "modelo_asr": "whisper-1",
+    "modelo_llm": "gemini-3.6-flash",
+    "duracao_audio_s": 218.25,
+    "t_transcricao_s": 11.38,
+    "t_extracao_s": 13.11,
+    "t_total_s": 24.49,
+    "rtf": 0.112,
+    "wer": 0.0449,
+    "json_valido": "Sim",
+    "esquema_valido": "Sim",
+    "campos_preenchidos": 19,
+    "campos_total": 22,
+    "tentativas_transcricao": 1,
+    "tentativas_extracao": 2,
+    "erro": "",
+    "campos_corretos": "",
+    "campos_parciais": "",
+    "campos_incorretos": "",
+    "campos_omitidos": "",
+    "fatos_gabarito": "",
+    "fatos_presentes": "",
+    "alucinacoes_maiores": "",
+    "alucinacoes_menores": "",
+    "omissoes_maiores": "",
+    "omissoes_menores": "",
+    "erros_de_transcricao": "",
+    "observacoes": ""
+  },
+  "transcricao": "Bom dia. Pode entrar. Eu sou a doutora Helena. A senhora é a mãe? Sou, sim. Meu nome é Juliana. Esse aqui é o meu filho, o Pedro. Oi Pedro, tudo bem? Qual é o nome completo dele? Pedro Henrique Souza Lima. E quantos anos ele tem? Sete anos, fez em março. Vocês moram aqui em Juiz de Fora? Moramos aqui, no bairro São Pedro. Ele nasceu aqui também. O que está acontecendo com o Pedro? Doutora, ele está com febre faz quatro dias. Começou no sábado e não passa. Eu dou o remédio, abaixa um pouco e depois volta. A senhora mediu a temperatura em casa? É. Chegou a trinta e nove e meio ontem à noite no termômetro. Que remédio a senhora está dando? De pirona em gotas, de seis em seis horas, a dose que está na receita antiga dele. Ele está reclamando de mais alguma coisa? Ele fala que dói o corpo todo e que dói atrás dos olhos. E ontem apareceram umas manchinhas vermelhas na barriga e nas costas. Está coçando? Um pouco, ele fica coçando. E ele está comendo e bebendo? Quase nada. Come muito pouco e eu tenho que ficar insistindo para tomar água. Hoje de manhã ele vomitou uma vez. Está fazendo xixi normalmente? Menos do que o normal. Hoje ele só foi ao banheiro uma vez. Teve algum sangramento de nariz ou de gengiva? Não, isso não. Alguém perto de vocês está doente? Lá na rua tem várias pessoas com dengue. Os dois vizinhos do lado tiveram dengue confirmada no mês passado. Em casa, por enquanto, só ele. O Pedro tem algum problema de saúde? Asma alguma doença? Não, ele é saudável. Só tem rinite de vez em quando. Toma algum remédio todo dia? Não, nenhum. Tem alergia a algum remédio? Ele tem alergia à amoxicilina. Uma vez deu umas placas vermelhas pelo corpo. Importante saber, as vacinas estão em dia? Estão todas em dia, eu trouxe a caderneta. Ótimo, agora eu vou examinar o Pedro e vou falando o que eu encontro. Peso de 24 quilos. Temperatura de 38,2. Frequência cardíaca de 110. Pressão arterial de 95 por 60. Mucosas um pouco secas. Criança corada. Exantema maculopapular no tronco. Abdomen flácido sem dor à palpação. Sem aumento do fígado. Prova do laço negativa. Tempo de enchimento capilar de 2 segundos. E aí, doutora, é dengue? Pelo quadro e pelos casos na sua rua, a principal suspeita é dengue sim. Ele não tem sinais de gravidade agora. Mas está bebendo pouco e tem risco de desidratação. Então a hidratação é o mais importante. Vou pedir um hemograma completo e o exame para confirmar a dengue. Em casa, ele precisa beber bastante líquido. Água, soro de reidratação oral, suco, água de cocô. Pode continuar adipirona para a febre e a dor. Não deibo profeno nem AAS, que aumentam o risco de sangramento. Se ele tiver dor forte na barriga, vômitos repetidos, sangramento, ficar muito sonolento ou parar de fazer xixi, traga ele imediatamente ao pronto atendimento. Entendi, doutora. E quero ver o Pedro de novo amanhã para reavaliar mesmo que ele melhore. Está bem. Muito obrigada.",
+  "resposta_bruta": "{\"identificacao\":{\"nome\":\"Pedro Henrique Souza Lima\",\"idade\":\"7 anos\",\"sexo\":\"masculino\",\"estado_civil\":null,\"naturalidade_procedencia\":\"Nascido e residente em Juiz de Fora, bairro São Pedro\",\"relator\":\"Mãe (Juliana)\"},\"subjetivo\":{\"queixa_principal\":\"Febre faz quatro dias\",\"tempo_sintoma\":\"4 dias\",\"historia_doenca_atual\":\"Paciente apresenta febre há 4 dias (início no sábado), com registro de 39,5 °C em termômetro na noite anterior, apresentando melhora parcial temporária após antitérmico. Queixa-se de mialgia difusa e dor retro-orbitária. Relata aparecimento de exantema pruriginoso em barriga e costas no dia anterior. Refere inapetência, baixa ingestão hídrica, um episódio de vômito pela manhã e diminuição da diurese (urinou apenas uma vez no dia). Nega sangramentos nasais ou gengivais.\",\"antecedentes_pessoais\":\"Previamente saudável, com rinite ocasional. Caderneta de vacinação em dia.\",\"medicamentos_em_uso\":\"Dipirona em gotas de 6 em 6 horas (dose de receita antiga). Nega uso contínuo de medicamentos.\",\"alergias\":\"Alergia à amoxicilina (apresentou placas vermelhas pelo corpo).\",\"historia_familiar\":\"Vizinhos com dengue confirmada no mês passado e diversos casos relatados na rua.\",\"habitos_de_vida\":null},\"objetivo\":{\"sinais_vitais\":\"Peso: 24 kg; Temperatura: 38,2 °C; FC: 110 bpm; PA: 95x60 mmHg\",\"exame_fisico\":\"Mucosas um pouco secas, criança corada. Exantema maculopapular no tronco. Abdômen flácido, sem dor à palpação, sem hepatometalia. Prova do laço negativa. Tempo de enchimento capilar de 2 segundos.\",\"exames_complementares\":null},\"avaliacao\":{\"hipoteses_diagnosticas\":\"Dengue\"},\"plano\":{\"conduta\":\"Hidratação oral abundante (água, soro de reidratação oral, suco, água de coco).\",\"prescricoes\":\"Manter dipirona para febre e dor. Contraindicados ibuprofeno e AAS.\",\"exames_solicitados\":\"Hemograma completo e exame para confirmar dengue.\",\"orientacoes_e_encaminhamentos\":\"Retorno no dia seguinte para reavaliação. Orientada a buscar pronto atendimento imediatamente se apresentar sinais de alarme (dor abdominal intensa, vômitos repetidos, sangramento, sonolência ou anúria).\"}}",
+  "prontuario": {
+    "identificacao": {
+      "nome": "Pedro Henrique Souza Lima",
+      "idade": "7 anos",
+      "sexo": "masculino",
+      "estado_civil": null,
+      "naturalidade_procedencia": "Nascido e residente em Juiz de Fora, bairro São Pedro",
+      "relator": "Mãe (Juliana)"
+    },
+    "subjetivo": {
+      "queixa_principal": "Febre faz quatro dias",
+      "tempo_sintoma": "4 dias",
+      "historia_doenca_atual": "Paciente apresenta febre há 4 dias (início no sábado), com registro de 39,5 °C em termômetro na noite anterior, apresentando melhora parcial temporária após antitérmico. Queixa-se de mialgia difusa e dor retro-orbitária. Relata aparecimento de exantema pruriginoso em barriga e costas no dia anterior. Refere inapetência, baixa ingestão hídrica, um episódio de vômito pela manhã e diminuição da diurese (urinou apenas uma vez no dia). Nega sangramentos nasais ou gengivais.",
+      "antecedentes_pessoais": "Previamente saudável, com rinite ocasional. Caderneta de vacinação em dia.",
+      "medicamentos_em_uso": "Dipirona em gotas de 6 em 6 horas (dose de receita antiga). Nega uso contínuo de medicamentos.",
+      "alergias": "Alergia à amoxicilina (apresentou placas vermelhas pelo corpo).",
+      "historia_familiar": "Vizinhos com dengue confirmada no mês passado e diversos casos relatados na rua.",
+      "habitos_de_vida": null
+    },
+    "objetivo": {
+      "sinais_vitais": "Peso: 24 kg; Temperatura: 38,2 °C; FC: 110 bpm; PA: 95x60 mmHg",
+      "exame_fisico": "Mucosas um pouco secas, criança corada. Exantema maculopapular no tronco. Abdômen flácido, sem dor à palpação, sem hepatometalia. Prova do laço negativa. Tempo de enchimento capilar de 2 segundos.",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Dengue"
+    },
+    "plano": {
+      "conduta": "Hidratação oral abundante (água, soro de reidratação oral, suco, água de coco).",
+      "prescricoes": "Manter dipirona para febre e dor. Contraindicados ibuprofeno e AAS.",
+      "exames_solicitados": "Hemograma completo e exame para confirmar dengue.",
+      "orientacoes_e_encaminhamentos": "Retorno no dia seguinte para reavaliação. Orientada a buscar pronto atendimento imediatamente se apresentar sinais de alarme (dor abdominal intensa, vômitos repetidos, sangramento, sonolência ou anúria)."
+    }
+  },
+  "json_valido": true,
+  "esquema_valido": true,
+  "duracao_audio_s": 218.25,
+  "t_transcricao_s": 11.378506700042635,
+  "t_extracao_s": 13.114359600003809,
+  "t_total_s": 24.492866300046444,
+  "tentativas_transcricao": 1,
+  "tentativas_extracao": 2,
+  "erro": ""
+}

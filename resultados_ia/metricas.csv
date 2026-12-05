@@ -1,0 +1,13 @@
+﻿data_hora;arquivo;cenario;execucao;modelo_asr;modelo_llm;duracao_audio_s;t_transcricao_s;t_extracao_s;t_total_s;rtf;wer;json_valido;esquema_valido;campos_preenchidos;campos_total;tentativas_transcricao;tentativas_extracao;erro;campos_corretos;campos_parciais;campos_incorretos;campos_omitidos;fatos_gabarito;fatos_presentes;alucinacoes_maiores;alucinacoes_menores;omissoes_maiores;omissoes_menores;erros_de_transcricao;observacoes
+2026-12-05T15:24:38;cenario1_caso_base.mp3;Caso base;1;whisper-1;gemini-3.6-flash;253.0;13.47;9.49;22.96;0.091;0.07;Sim;Sim;20;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:25:05;cenario1_caso_base.mp3;Caso base;2;whisper-1;gemini-3.6-flash;253.0;15.01;11.13;26.14;0.103;0.07;Sim;Sim;21;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:25:31;cenario1_caso_base.mp3;Caso base;3;whisper-1;gemini-3.6-flash;253.0;14.51;11.48;25.99;0.103;0.07;Sim;Sim;21;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:25:57;cenario2_pediatrico.mp3;Pediátrico;1;whisper-1;gemini-3.6-flash;218.25;14.07;10.21;24.28;0.111;0.0449;Sim;Sim;18;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:26:23;cenario2_pediatrico.mp3;Pediátrico;2;whisper-1;gemini-3.6-flash;218.25;15.61;10.47;26.08;0.12;0.0449;Sim;Sim;18;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:47:02;cenario2_pediatrico.mp3;Pediátrico;3;whisper-1;gemini-3.6-flash;218.25;11.38;13.11;24.49;0.112;0.0449;Sim;Sim;19;22;1;2;;;;;;;;;;;;;
+2026-12-05T15:47:25;cenario3_assintomatico.mp3;Assintomático;1;whisper-1;gemini-3.6-flash;188.2;11.9;8.86;20.76;0.11;0.0853;Sim;Sim;20;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:47:47;cenario3_assintomatico.mp3;Assintomático;2;whisper-1;gemini-3.6-flash;188.2;10.53;12.17;22.71;0.121;0.0853;Sim;Sim;20;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:48:12;cenario3_assintomatico.mp3;Assintomático;3;whisper-1;gemini-3.6-flash;188.2;11.87;12.55;24.42;0.13;0.0853;Sim;Sim;20;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:55:26;cenario4_gastrointestinal.mp3;Gastrointestinal;1;whisper-1;gemini-3.6-flash;206.06;11.97;51.43;63.4;0.308;0.062;Sim;Sim;20;22;1;2;;;;;;;;;;;;;
+2026-12-05T15:56:21;cenario4_gastrointestinal.mp3;Gastrointestinal;2;whisper-1;gemini-3.6-flash;206.06;12.11;42.91;55.02;0.267;0.062;Sim;Sim;20;22;1;1;;;;;;;;;;;;;
+2026-12-05T15:57:55;cenario4_gastrointestinal.mp3;Gastrointestinal;3;whisper-1;gemini-3.6-flash;206.06;11.89;82.71;94.6;0.459;0.062;Sim;Sim;20;22;1;1;;;;;;;;;;;;;

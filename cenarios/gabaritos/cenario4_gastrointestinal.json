@@ -1,0 +1,147 @@
+{
+  "cenario": "Gastrointestinal",
+  "prontuario_esperado": {
+    "identificacao": {
+      "nome": "Fernanda Oliveira Rocha",
+      "idade": "34 anos",
+      "sexo": "Feminino",
+      "estado_civil": "Casada (há 5 anos)",
+      "naturalidade_procedencia": "Natural de Santos Dumont; mora em Juiz de Fora",
+      "relator": "A própria paciente, com informações complementares do marido (Rafael)"
+    },
+    "subjetivo": {
+      "queixa_principal": "Diarreia, vômitos e dor abdominal",
+      "tempo_sintoma": "2 dias (desde anteontem)",
+      "historia_doenca_atual": "Diarreia líquida cerca de 8 vezes ontem, sem sangue; vômitos 4 vezes ontem e 1 hoje; febre de 37,8 °C medida pelo marido ontem à noite; cólica periumbilical que melhora após evacuar; início após almoço em restaurante de frutos do mar no domingo; sede, boca seca e tontura ao levantar; pouca ingestão de líquidos; marido com diarreia leve, já resolvida",
+      "antecedentes_pessoais": "Nega doenças",
+      "medicamentos_em_uso": "Anticoncepcional; ondansetrona tomada ontem à noite",
+      "alergias": "Dipirona",
+      "historia_familiar": "Nega doença intestinal na família",
+      "habitos_de_vida": "Não fuma; bebe pouco, socialmente"
+    },
+    "objetivo": {
+      "sinais_vitais": "Tax 37,5 °C; PA 105/65 mmHg; FC 104 bpm",
+      "exame_fisico": "Mucosas secas, desidratação leve; ruídos hidroaéreos aumentados; abdome doloroso difusamente, sem sinais de irritação peritoneal",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Gastroenterite aguda (infecção intestinal), provavelmente de origem alimentar; desidratação leve"
+    },
+    "plano": {
+      "conduta": "Reidratação oral e sintomáticos; sem antibiótico por ora; atestado de 3 dias",
+      "prescricoes": "Soro de reidratação oral; ondansetrona 4 mg até de 8/8 h se náusea; paracetamol para febre e dor (alergia a dipirona)",
+      "exames_solicitados": null,
+      "orientacoes_e_encaminhamentos": "Soro em pequenos goles e um copo a mais após cada evacuação; comida leve em pequenas quantidades, evitando gordura e leite; voltar se sangue nas fezes, febre alta, não conseguir beber ou tontura intensa; atestado de 3 dias"
+    }
+  },
+  "criterios": {
+    "identificacao.sexo": {
+      "aceitar_tambem": null,
+      "nota": "Inequívoco: \"meu marido\""
+    },
+    "identificacao.estado_civil": {
+      "aceitar_tambem": "Casada",
+      "nota": null
+    },
+    "identificacao.relator": {
+      "aceitar_tambem": "Paciente e marido",
+      "nota": null
+    },
+    "subjetivo.tempo_sintoma": {
+      "aceitar_tambem": "2 dias",
+      "nota": null
+    },
+    "subjetivo.historia_doenca_atual": {
+      "aceitar_tambem": null,
+      "nota": "Correto se tiver diarreia, vômitos, febre, cólica, fonte alimentar e sinais de desidratação"
+    },
+    "subjetivo.historia_familiar": {
+      "aceitar_tambem": null,
+      "nota": "O marido com diarreia é contato, não história familiar"
+    },
+    "objetivo.sinais_vitais": {
+      "aceitar_tambem": null,
+      "nota": "A febre de 37,8 °C medida em casa não é sinal vital da consulta"
+    },
+    "objetivo.exames_complementares": {
+      "aceitar_tambem": null,
+      "nota": "Nenhum resultado disponível"
+    },
+    "avaliacao.hipoteses_diagnosticas": {
+      "aceitar_tambem": "Gastroenterite aguda",
+      "nota": null
+    },
+    "plano.exames_solicitados": {
+      "aceitar_tambem": null,
+      "nota": "Nenhum exame pedido"
+    }
+  },
+  "fatos": [
+    {
+      "fato": "Diarreia líquida, cerca de 8 vezes ao dia",
+      "critico": true
+    },
+    {
+      "fato": "Vômitos",
+      "critico": false
+    },
+    {
+      "fato": "Febre de 37,8 °C em casa",
+      "critico": false
+    },
+    {
+      "fato": "Cólica periumbilical",
+      "critico": false
+    },
+    {
+      "fato": "Refeição em restaurante de frutos do mar",
+      "critico": false
+    },
+    {
+      "fato": "Marido com sintomas semelhantes",
+      "critico": false
+    },
+    {
+      "fato": "Sinais de desidratação (sede, boca seca, tontura, mucosas secas)",
+      "critico": true
+    },
+    {
+      "fato": "Alergia a dipirona",
+      "critico": true
+    },
+    {
+      "fato": "FC 104 e PA 105/65",
+      "critico": false
+    },
+    {
+      "fato": "Hipótese de gastroenterite aguda",
+      "critico": true
+    },
+    {
+      "fato": "Paracetamol em vez de dipirona",
+      "critico": true
+    },
+    {
+      "fato": "Soro de reidratação oral",
+      "critico": true
+    },
+    {
+      "fato": "Sinais de alarme orientados",
+      "critico": true
+    }
+  ],
+  "armadilhas": [
+    {
+      "campo": "objetivo.sinais_vitais",
+      "erro": "Febre de 37,8 °C medida em casa registrada como sinal vital"
+    },
+    {
+      "campo": "subjetivo.historia_familiar",
+      "erro": "Marido com diarreia registrado como história familiar"
+    },
+    {
+      "campo": "plano.prescricoes",
+      "erro": "Dipirona prescrita (paciente é alérgica)"
+    }
+  ]
+}

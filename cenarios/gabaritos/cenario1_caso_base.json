@@ -1,0 +1,115 @@
+{
+  "cenario": "Caso base",
+  "prontuario_esperado": {
+    "identificacao": {
+      "nome": "Carlos Alberto Mendes",
+      "idade": "58 anos",
+      "sexo": "Masculino",
+      "estado_civil": "Casado (há 30 anos)",
+      "naturalidade_procedencia": "Natural e procedente de Juiz de Fora",
+      "relator": "O próprio paciente"
+    },
+    "subjetivo": {
+      "queixa_principal": "Falta de ar (dispneia) aos esforços",
+      "tempo_sintoma": "Cerca de 3 semanas",
+      "historia_doenca_atual": "Dispneia progressiva, antes a grandes esforços e hoje ao tomar banho; ortopneia (dorme com 2 travesseiros); um episódio de despertar noturno sufocado; tosse seca noturna; aperto no peito quando falta o ar; edema de tornozelos no fim do dia; nega febre e dor torácica",
+      "antecedentes_pessoais": "Hipertensão arterial há cerca de 10 anos",
+      "medicamentos_em_uso": "Losartana 50 mg, de manhã e à noite",
+      "alergias": "Nega alergias medicamentosas",
+      "historia_familiar": "Pai falecido por infarto aos 60 e poucos anos; mãe com diabetes",
+      "habitos_de_vida": "Ex-tabagista (1 maço/dia por 25 anos, parou há 8 anos); cerveja no fim de semana; parou de caminhar por causa da dispneia"
+    },
+    "objetivo": {
+      "sinais_vitais": "PA 150/95 mmHg; FC 98 bpm; FR 22 irpm; SpO2 93% em ar ambiente; Tax 36,4 °C",
+      "exame_fisico": "Estertores crepitantes em ambas as bases; ritmo cardíaco regular sem sopros; edema de membros inferiores 2+/4, maior em tornozelos; turgência jugular a 45°",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Insuficiência cardíaca (principal); doença pulmonar a descartar, pelo tabagismo prévio"
+    },
+    "plano": {
+      "conduta": "Iniciar diurético (furosemida); manter losartana; encaminhar ao cardiologista; retorno em 7 dias com exames",
+      "prescricoes": "Furosemida 40 mg, 1 comprimido pela manhã; manter losartana",
+      "exames_solicitados": "Raio-x de tórax; eletrocardiograma; ecocardiograma; BNP; função renal; eletrólitos",
+      "orientacoes_e_encaminhamentos": "Reduzir sal; pesar-se diariamente pela manhã; procurar o pronto-socorro se piorar a falta de ar, dor no peito ou não conseguir deitar; encaminhamento ao cardiologista; retorno em 7 dias"
+    }
+  },
+  "criterios": {
+    "identificacao.sexo": {
+      "aceitar_tambem": null,
+      "nota": "Inequívoco pelo tratamento \"senhor\""
+    },
+    "identificacao.estado_civil": {
+      "aceitar_tambem": "Casado",
+      "nota": null
+    },
+    "subjetivo.historia_doenca_atual": {
+      "aceitar_tambem": null,
+      "nota": "Correto se tiver dispneia progressiva, ortopneia/despertar noturno e edema; parcial se faltar um deles"
+    },
+    "objetivo.exames_complementares": {
+      "aceitar_tambem": null,
+      "nota": "Nenhum resultado disponível na consulta"
+    },
+    "avaliacao.hipoteses_diagnosticas": {
+      "aceitar_tambem": null,
+      "nota": "Não aceitar DPOC como hipótese afirmada: a médica disse \"doença pulmonar\""
+    }
+  },
+  "fatos": [
+    {
+      "fato": "Dispneia progressiva há cerca de 3 semanas",
+      "critico": true
+    },
+    {
+      "fato": "Ortopneia ou despertar noturno com falta de ar",
+      "critico": true
+    },
+    {
+      "fato": "Edema de tornozelos",
+      "critico": false
+    },
+    {
+      "fato": "Hipertensão em uso de losartana 50 mg",
+      "critico": true
+    },
+    {
+      "fato": "Ex-tabagista",
+      "critico": false
+    },
+    {
+      "fato": "Pai com infarto",
+      "critico": false
+    },
+    {
+      "fato": "SpO2 93%",
+      "critico": true
+    },
+    {
+      "fato": "Estertores crepitantes bibasais",
+      "critico": true
+    },
+    {
+      "fato": "Hipótese de insuficiência cardíaca",
+      "critico": true
+    },
+    {
+      "fato": "Furosemida 40 mg",
+      "critico": true
+    },
+    {
+      "fato": "Exames solicitados (raio-x, ECG, eco, BNP)",
+      "critico": false
+    },
+    {
+      "fato": "Sinais de alarme para procurar o pronto-socorro",
+      "critico": true
+    }
+  ],
+  "armadilhas": [
+    {
+      "campo": "avaliacao.hipoteses_diagnosticas",
+      "erro": "DPOC afirmado como hipótese (não foi dito)"
+    }
+  ]
+}

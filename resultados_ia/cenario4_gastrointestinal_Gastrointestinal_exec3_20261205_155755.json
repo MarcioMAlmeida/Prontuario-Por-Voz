@@ -1,0 +1,80 @@
+{
+  "metricas": {
+    "data_hora": "2026-12-05T15:57:55",
+    "arquivo": "cenario4_gastrointestinal.mp3",
+    "cenario": "Gastrointestinal",
+    "execucao": 3,
+    "modelo_asr": "whisper-1",
+    "modelo_llm": "gemini-3.6-flash",
+    "duracao_audio_s": 206.06,
+    "t_transcricao_s": 11.89,
+    "t_extracao_s": 82.71,
+    "t_total_s": 94.6,
+    "rtf": 0.459,
+    "wer": 0.062,
+    "json_valido": "Sim",
+    "esquema_valido": "Sim",
+    "campos_preenchidos": 20,
+    "campos_total": 22,
+    "tentativas_transcricao": 1,
+    "tentativas_extracao": 1,
+    "erro": "",
+    "campos_corretos": "",
+    "campos_parciais": "",
+    "campos_incorretos": "",
+    "campos_omitidos": "",
+    "fatos_gabarito": "",
+    "fatos_presentes": "",
+    "alucinacoes_maiores": "",
+    "alucinacoes_menores": "",
+    "omissoes_maiores": "",
+    "omissoes_menores": "",
+    "erros_de_transcricao": "",
+    "observacoes": ""
+  },
+  "transcricao": "Bom dia. Pode sentar. Eu sou a doutora Helena. Qual é o seu nome? Fernanda Oliveira Rocha. Esse é o meu marido, o Rafael. Bom dia, doutora. Bom dia. Fernanda, quantos anos você tem? Trinta e quatro. Vocês são casados? Somos, há cinco anos. E vocês moram onde? Moramos aqui em Juiz de Fora, mas eu sou de Santos Dumont. O que está acontecendo? Doutora, eu estou péssima. Desde anteontem eu estou com diarreia, vomitando e com muita dor na barriga. Como é essa diarreia? Quantas vezes por dia? Umas oito vezes ontem. É bem líquida. Tem sangue ou muco nas fezes? Não vi sangue, não. E os vômitos? Vomitei umas quatro vezes ontem. Hoje, só uma vez, de manhã. Ela também teve febre ontem à noite, doutora. Eu medi e deu trinta e sete e oito. E a dor na barriga, como é? É uma cólica, vai e volta, mais em volta do umbigo. Melhora um pouco depois que eu vou ao banheiro. Vocês sabem o que pode ter causado? A gente acha que foi o almoço de domingo. Comemos num restaurante de frutos do mar. Eu também tive diarreia na segunda, mas foi mais leve. Já passou. Entendi. Fernanda, você tem conseguido beber água? Pouco, porque tudo que eu tomo parece que volta. Estou com muita sede e a boca seca. Tontura quando levanta? Um pouco, sim. Você tem algum problema de saúde? Não, eu sou saudável. Toma algum remédio? Só o anticoncepcional. E tomei um remédio para vômito que tinha em casa, a ondansetrona, ontem à noite. Tem alergia a algum medicamento? Tenho alergia à dipirona. Na família, alguém tem doença do intestino? Que eu saiba, não. Você fuma ou bebe? Não fumo. Bebo pouco, só em festa. Certo. Vou te examinar e vou falando o que eu encontro. Temperatura de 37,5. Pressão arterial de 105 por 65. Frequência cardíaca de 104. Mucosas secas, desidratação leve. Abdomen com ruídos aumentados, doloroso difusamente a palpação, sem sinais de irritação peritonial. Fernanda, o mais provável é uma gastroenterite aguda, uma infecção intestinal, provavelmente pela comida do restaurante. Você está um pouco desidratada. Vou receitar soro de reidratação oral. Tomem pequenos goles, várias vezes ao dia, e um copo a mais depois de cada evacuação. Pode tomar onda ansetrona, 4mg até de 8 em 8 horas se tiver enjoo. Para febre e a dor, paracetamol, já que você tem alergia de pirona. Não precisa de antibiótico por enquanto. Se aparecer sangue nas fezes, febre alta, se você não conseguir beber nada ou ficar muito tonta, volte imediatamente. Ela pode comer normal? Pode comida leve, em pequenas quantidades. Evite gordura e leite por alguns dias. E vou dar um atestado de 3 dias para ela. Obrigada. De Tora.",
+  "resposta_bruta": "{\"identificacao\":{\"nome\":\"Fernanda Oliveira Rocha\",\"idade\":\"34 anos\",\"sexo\":\"Feminino\",\"estado_civil\":\"Casada\",\"naturalidade_procedencia\":\"Natural de Santos Dumont, mora em Juiz de Fora\",\"relator\":\"Paciente e acompanhante (marido, Rafael)\"},\"subjetivo\":{\"queixa_principal\":\"Diarreia, vômitos e dor na barriga\",\"tempo_sintoma\":\"Desde anteontem\",\"historia_doenca_atual\":\"Paciente relata diarreia líquida sem sangue visível (cerca de 8 evacuações ontem) e vômitos (4 vezes ontem e 1 hoje de manhã). Apresentou febre de 37,8 °C ontem à noite. Refere dor em cólica periumbilical que vai e volta, com melhora parcial após evacuar. Apresenta pouca ingestão de líquidos devido aos vômitos, muita sede, boca seca e tontura ao se levantar. Suspeita que a causa foi refeição com frutos do mar no domingo.\",\"antecedentes_pessoais\":\"Nega problemas de saúde prévios\",\"medicamentos_em_uso\":\"Anticoncepcional e ondansetrona (tomou ontem à noite)\",\"alergias\":\"Alergia à dipirona\",\"historia_familiar\":\"Nega doenças intestinais na família\",\"habitos_de_vida\":\"Nega tabagismo. Etilismo ocasional (pouco, só em festas)\"},\"objetivo\":{\"sinais_vitais\":\"Temperatura de 37,5 °C, Pressão arterial de 105 x 65 mmHg, Frequência cardíaca de 104 bpm\",\"exame_fisico\":\"Mucosas secas, desidratação leve. Abdômen com ruídos aumentados, doloroso difusamente à palpação, sem sinais de irritação peritoneal\",\"exames_complementares\":null},\"avaliacao\":{\"hipoteses_diagnosticas\":\"Gastroenterite aguda, desidratação leve\"},\"plano\":{\"conduta\":\"Orientações quanto ao soro de reidratação oral em pequenos goles e copo extra após evacuações; dieta leve em pequenas quantidades, evitando alimentos gordurosos e leite por alguns dias\",\"prescricoes\":\"Soro de reidratação oral; Ondansetrona 4mg até de 8 em 8 horas se tiver enjoo; Paracetamol para febre e dor\",\"exames_solicitados\":null,\"orientacoes_e_encaminhamentos\":\"Retorno imediato se apresentar sangue nas fezes, febre alta, incapacidade de ingerir líquidos ou tontura intensa. Concedido atestado médico de 3 dias\"}}",
+  "prontuario": {
+    "identificacao": {
+      "nome": "Fernanda Oliveira Rocha",
+      "idade": "34 anos",
+      "sexo": "Feminino",
+      "estado_civil": "Casada",
+      "naturalidade_procedencia": "Natural de Santos Dumont, mora em Juiz de Fora",
+      "relator": "Paciente e acompanhante (marido, Rafael)"
+    },
+    "subjetivo": {
+      "queixa_principal": "Diarreia, vômitos e dor na barriga",
+      "tempo_sintoma": "Desde anteontem",
+      "historia_doenca_atual": "Paciente relata diarreia líquida sem sangue visível (cerca de 8 evacuações ontem) e vômitos (4 vezes ontem e 1 hoje de manhã). Apresentou febre de 37,8 °C ontem à noite. Refere dor em cólica periumbilical que vai e volta, com melhora parcial após evacuar. Apresenta pouca ingestão de líquidos devido aos vômitos, muita sede, boca seca e tontura ao se levantar. Suspeita que a causa foi refeição com frutos do mar no domingo.",
+      "antecedentes_pessoais": "Nega problemas de saúde prévios",
+      "medicamentos_em_uso": "Anticoncepcional e ondansetrona (tomou ontem à noite)",
+      "alergias": "Alergia à dipirona",
+      "historia_familiar": "Nega doenças intestinais na família",
+      "habitos_de_vida": "Nega tabagismo. Etilismo ocasional (pouco, só em festas)"
+    },
+    "objetivo": {
+      "sinais_vitais": "Temperatura de 37,5 °C, Pressão arterial de 105 x 65 mmHg, Frequência cardíaca de 104 bpm",
+      "exame_fisico": "Mucosas secas, desidratação leve. Abdômen com ruídos aumentados, doloroso difusamente à palpação, sem sinais de irritação peritoneal",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Gastroenterite aguda, desidratação leve"
+    },
+    "plano": {
+      "conduta": "Orientações quanto ao soro de reidratação oral em pequenos goles e copo extra após evacuações; dieta leve em pequenas quantidades, evitando alimentos gordurosos e leite por alguns dias",
+      "prescricoes": "Soro de reidratação oral; Ondansetrona 4mg até de 8 em 8 horas se tiver enjoo; Paracetamol para febre e dor",
+      "exames_solicitados": null,
+      "orientacoes_e_encaminhamentos": "Retorno imediato se apresentar sangue nas fezes, febre alta, incapacidade de ingerir líquidos ou tontura intensa. Concedido atestado médico de 3 dias"
+    }
+  },
+  "json_valido": true,
+  "esquema_valido": true,
+  "duracao_audio_s": 206.05999755859375,
+  "t_transcricao_s": 11.887706800014712,
+  "t_extracao_s": 82.71351510006934,
+  "t_total_s": 94.60122190008406,
+  "tentativas_transcricao": 1,
+  "tentativas_extracao": 1,
+  "erro": ""
+}

@@ -1,0 +1,23 @@
+{
+  "velocidade": "+0%",
+  "edge_tts": "7.4.2",
+  "cenarios": {
+    "cenario1_caso_base": {
+      "Médica": "pt-BR-FranciscaNeural",
+      "Paciente": "pt-BR-AntonioNeural"
+    },
+    "cenario2_pediatrico": {
+      "Médica": "pt-BR-FranciscaNeural",
+      "Mãe": "pt-BR-ThalitaMultilingualNeural"
+    },
+    "cenario3_assintomatico": {
+      "Médica": "pt-BR-FranciscaNeural",
+      "Paciente": "pt-BR-ThalitaMultilingualNeural"
+    },
+    "cenario4_gastrointestinal": {
+      "Médica": "pt-BR-FranciscaNeural",
+      "Paciente": "pt-BR-ThalitaMultilingualNeural",
+      "Marido": "pt-BR-AntonioNeural"
+    }
+  }
+}

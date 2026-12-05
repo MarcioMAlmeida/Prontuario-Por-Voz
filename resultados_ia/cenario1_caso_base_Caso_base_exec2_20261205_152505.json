@@ -1,0 +1,80 @@
+{
+  "metricas": {
+    "data_hora": "2026-12-05T15:25:05",
+    "arquivo": "cenario1_caso_base.mp3",
+    "cenario": "Caso base",
+    "execucao": 2,
+    "modelo_asr": "whisper-1",
+    "modelo_llm": "gemini-3.6-flash",
+    "duracao_audio_s": 253.0,
+    "t_transcricao_s": 15.01,
+    "t_extracao_s": 11.13,
+    "t_total_s": 26.14,
+    "rtf": 0.103,
+    "wer": 0.07,
+    "json_valido": "Sim",
+    "esquema_valido": "Sim",
+    "campos_preenchidos": 21,
+    "campos_total": 22,
+    "tentativas_transcricao": 1,
+    "tentativas_extracao": 1,
+    "erro": "",
+    "campos_corretos": "",
+    "campos_parciais": "",
+    "campos_incorretos": "",
+    "campos_omitidos": "",
+    "fatos_gabarito": "",
+    "fatos_presentes": "",
+    "alucinacoes_maiores": "",
+    "alucinacoes_menores": "",
+    "omissoes_maiores": "",
+    "omissoes_menores": "",
+    "erros_de_transcricao": "",
+    "observacoes": ""
+  },
+  "transcricao": "Boa tarde. Pode sentar, por favor. Eu sou a doutora Helena. Qual é o seu nome completo? Boa tarde, doutora. Meu nome é Carlos Alberto Mendes. Quantos anos o senhor tem, seu Carlos? Cinquenta e oito. O senhor é casado? Sou casado, sim. Trinta anos já. E o senhor é daqui mesmo, de Juiz de Fora? Nasci aqui e sempre morei aqui. Certo. Então me conta, o que trouxe o senhor hoje? Olha, doutora, é uma falta de ar que está me incomodando. Quando eu subo a ladeira de casa eu tenho que parar no meio do caminho para respirar. Há quanto tempo o senhor sente essa falta de ar? Umas três semanas, mais ou menos. No começo era só quando eu fazia muito esforço, agora até para tomar banho eu fico cansado. Entendi. E à noite, para dormir, como está? Eu tenho dormido com dois travesseiros, porque deitado reto parece que piora. Uma noite eu acordei sufocado e tive que sentar na cama. Tem tosse? Tenho uma tosse seca, principalmente de noite. Não sai catarro. Febre, dor no peito? Febre não. Dor no peito também não. É mais um aperto quando falta o ar. Notou inchaço nas pernas? Agora que a senhora falou, os tornozelos estão inchando no fim do dia. O sapato fica apertado. O senhor tem algum problema de saúde conhecido? Tenho pressão alta faz uns 10 anos. E toma algum remédio? Tomo losartana, 50mg, de manhã e de noite. Tem alergia a algum medicamento? Que eu saiba, não. Nunca tive. Alguém na sua família tem problema de coração? Meu pai morreu de infarto, com 60 e poucos anos. Minha mãe tinha diabetes. O senhor fuma ou já fumou? Fumei por uns 25 anos, um maço por dia. Parei faz 8 anos. E bebida alcoólica? Uma cerveja no fim de semana, só. Faz alguma atividade física? Eu caminhava, mas com essa falta de ar eu parei. Certo, seu Carlos. Agora eu vou examinar o senhor e vou falando em voz alta o que eu encontro, tudo bem? Tudo bem. Pressão arterial de 150 por 95. Frequência cardíaca de 98 batimentos por minuto. Frequência respiratória de 22. Saturação de oxigênio de 93% em ar ambiente. Temperatura de 36,4. Nausculta pulmonar, estertores crepitantes nas duas bases. Nausculta cardíaca, ritmo regular, sem sopros. Edema de membros inferiores, mais nos tornozelos, duas cruzes em 4. Turgência jugular presente com o paciente a 45 graus. E aí, doutora, é grave? Seu Carlos, pelo que o senhor contou e pelo exame, a minha principal suspeita é de insuficiência cardíaca. Ou seja, o coração não está bombeando sangue como deveria. Também quero descartar uma doença pulmonar, por causa do tempo que o senhor fumou. Entendi. Eu vou pedir um raio-x de tórax, um eletrocardiograma, um ecocardiograma e exames de sangue, incluindo o BNP, função dos rins e eletrólitos. Vou começar furosemida, 40mg, um comprimido de manhã, para tirar o excesso de líquido. O senhor continua com a losartana como está. Quero que o senhor diminua o sal da comida e se pese todo dia de manhã. Se a falta de ar piorar, se aparecer dor no peito ou se o senhor não conseguir deitar, procure o pronto-socorro na hora. Pode deixar. E vou encaminhar o senhor para o cardiologista. A gente se vê de novo em sete dias com os exames. Obrigado, doutora.",
+  "resposta_bruta": "{\"identificacao\":{\"nome\":\"Carlos Alberto Mendes\",\"idade\":\"58 anos\",\"sexo\":\"Masculino\",\"estado_civil\":\"Casado\",\"naturalidade_procedencia\":\"Nasceu e mora em Juiz de Fora\",\"relator\":\"Paciente\"},\"subjetivo\":{\"queixa_principal\":\"Falta de ar\",\"tempo_sintoma\":\"Umas 3 semanas\",\"historia_doenca_atual\":\"Paciente refere falta de ar há cerca de 3 semanas, inicialmente aos grandes esforços (como subir ladeira) e com progressão para pequenos esforços (como tomar banho). Apresenta ortopneia (necessidade de dois travesseiros para dormir), episódio de dispneia paroxística noturna (acordou sufocado e teve que sentar na cama) e tosse seca noturna sem expectoração. Nega febre e dor no peito, mas refere aperto no peito associado à falta de ar. Refere inchaço nos tornozelos no fim do dia.\",\"antecedentes_pessoais\":\"Pressão alta há cerca de 10 anos\",\"medicamentos_em_uso\":\"Losartana 50mg de manhã e de noite\",\"alergias\":\"Nega alergias\",\"historia_familiar\":\"Pai faleceu de infarto com 60 e poucos anos; mãe tinha diabetes\",\"habitos_de_vida\":\"Ex-tabagista (fumou 1 maço por dia durante 25 anos, parou há 8 anos); etilismo social (uma cerveja no fim de semana); sedentário no momento (parou as caminhadas devido à falta de ar)\"},\"objetivo\":{\"sinais_vitais\":\"Pressão arterial: 150x95 mmHg; Frequência cardíaca: 98 bpm; Frequência respiratória: 22 irpm; Saturação de oxigênio: 93% em ar ambiente; Temperatura: 36,4 °C\",\"exame_fisico\":\"Ausculta pulmonar: estertores crepitantes nas duas bases. Ausculta cardíaca: ritmo regular, sem sopros. Edema de membros inferiores, mais nos tornozelos, duas cruzes em 4 (2+/4+). Turgência jugular presente com paciente a 45 graus.\",\"exames_complementares\":null},\"avaliacao\":{\"hipoteses_diagnosticas\":\"Insuficiência cardíaca; Doença pulmonar (a descartar)\"},\"plano\":{\"conduta\":\"Iniciar diurético de alça, manter medicação anti-hipertensiva prévia, solicitar exames laboratoriais e de imagem, orientar sinais de alarme e encaminhar para avaliação especializada.\",\"prescricoes\":\"Furosemida 40mg, 1 comprimido de manhã; Manter Losartana 50mg de manhã e de noite\",\"exames_solicitados\":\"Raio-x de tórax, eletrocardiograma, ecocardiograma, exames de sangue (BNP, função renal e eletrólitos)\",\"orientacoes_e_encaminhamentos\":\"Diminuir o sal da comida; pesar-se todo dia de manhã; procurar pronto-socorro imediatamente se a falta de ar piorar, se aparecer dor no peito ou se não conseguir deitar; encaminhado ao cardiologista; retorno em 7 dias com os exames solicitados\"}}",
+  "prontuario": {
+    "identificacao": {
+      "nome": "Carlos Alberto Mendes",
+      "idade": "58 anos",
+      "sexo": "Masculino",
+      "estado_civil": "Casado",
+      "naturalidade_procedencia": "Nasceu e mora em Juiz de Fora",
+      "relator": "Paciente"
+    },
+    "subjetivo": {
+      "queixa_principal": "Falta de ar",
+      "tempo_sintoma": "Umas 3 semanas",
+      "historia_doenca_atual": "Paciente refere falta de ar há cerca de 3 semanas, inicialmente aos grandes esforços (como subir ladeira) e com progressão para pequenos esforços (como tomar banho). Apresenta ortopneia (necessidade de dois travesseiros para dormir), episódio de dispneia paroxística noturna (acordou sufocado e teve que sentar na cama) e tosse seca noturna sem expectoração. Nega febre e dor no peito, mas refere aperto no peito associado à falta de ar. Refere inchaço nos tornozelos no fim do dia.",
+      "antecedentes_pessoais": "Pressão alta há cerca de 10 anos",
+      "medicamentos_em_uso": "Losartana 50mg de manhã e de noite",
+      "alergias": "Nega alergias",
+      "historia_familiar": "Pai faleceu de infarto com 60 e poucos anos; mãe tinha diabetes",
+      "habitos_de_vida": "Ex-tabagista (fumou 1 maço por dia durante 25 anos, parou há 8 anos); etilismo social (uma cerveja no fim de semana); sedentário no momento (parou as caminhadas devido à falta de ar)"
+    },
+    "objetivo": {
+      "sinais_vitais": "Pressão arterial: 150x95 mmHg; Frequência cardíaca: 98 bpm; Frequência respiratória: 22 irpm; Saturação de oxigênio: 93% em ar ambiente; Temperatura: 36,4 °C",
+      "exame_fisico": "Ausculta pulmonar: estertores crepitantes nas duas bases. Ausculta cardíaca: ritmo regular, sem sopros. Edema de membros inferiores, mais nos tornozelos, duas cruzes em 4 (2+/4+). Turgência jugular presente com paciente a 45 graus.",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Insuficiência cardíaca; Doença pulmonar (a descartar)"
+    },
+    "plano": {
+      "conduta": "Iniciar diurético de alça, manter medicação anti-hipertensiva prévia, solicitar exames laboratoriais e de imagem, orientar sinais de alarme e encaminhar para avaliação especializada.",
+      "prescricoes": "Furosemida 40mg, 1 comprimido de manhã; Manter Losartana 50mg de manhã e de noite",
+      "exames_solicitados": "Raio-x de tórax, eletrocardiograma, ecocardiograma, exames de sangue (BNP, função renal e eletrólitos)",
+      "orientacoes_e_encaminhamentos": "Diminuir o sal da comida; pesar-se todo dia de manhã; procurar pronto-socorro imediatamente se a falta de ar piorar, se aparecer dor no peito ou se não conseguir deitar; encaminhado ao cardiologista; retorno em 7 dias com os exames solicitados"
+    }
+  },
+  "json_valido": true,
+  "esquema_valido": true,
+  "duracao_audio_s": 253.0,
+  "t_transcricao_s": 15.010810899897479,
+  "t_extracao_s": 11.126821300014853,
+  "t_total_s": 26.137632199912332,
+  "tentativas_transcricao": 1,
+  "tentativas_extracao": 1,
+  "erro": ""
+}

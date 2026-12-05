@@ -1,0 +1,80 @@
+{
+  "metricas": {
+    "data_hora": "2026-12-05T15:47:47",
+    "arquivo": "cenario3_assintomatico.mp3",
+    "cenario": "Assintomático",
+    "execucao": 2,
+    "modelo_asr": "whisper-1",
+    "modelo_llm": "gemini-3.6-flash",
+    "duracao_audio_s": 188.2,
+    "t_transcricao_s": 10.53,
+    "t_extracao_s": 12.17,
+    "t_total_s": 22.71,
+    "rtf": 0.121,
+    "wer": 0.0853,
+    "json_valido": "Sim",
+    "esquema_valido": "Sim",
+    "campos_preenchidos": 20,
+    "campos_total": 22,
+    "tentativas_transcricao": 1,
+    "tentativas_extracao": 1,
+    "erro": "",
+    "campos_corretos": "",
+    "campos_parciais": "",
+    "campos_incorretos": "",
+    "campos_omitidos": "",
+    "fatos_gabarito": "",
+    "fatos_presentes": "",
+    "alucinacoes_maiores": "",
+    "alucinacoes_menores": "",
+    "omissoes_maiores": "",
+    "omissoes_menores": "",
+    "erros_de_transcricao": "",
+    "observacoes": ""
+  },
+  "transcricao": "Boa tarde, pode entrar. Tudo bem? Tudo ótimo, doutora. Boa tarde. Eu sou a doutora Helena. Me fala o seu nome completo, por favor. Mariana Costa Ferreira. Quantos anos você tem, Mariana? 46. Estado civil? Divorciada. Você é de Juiz de Fora? Não, eu nasci em Belo Horizonte, mas moro aqui há uns 15 anos. E o que te traz aqui hoje? Na verdade, doutora, eu estou bem. Vim só renovar a receita do meu remédio da tireoide, que está acabando. Qual remédio você toma? Levo tiroxina, 75 microgramas, em jejum, todo dia de manhã. Desde quando você tem hipotireoidismo? Descobri faz uns 6 anos. Desde então tomo remédio e está tudo controlado. Tem sentido alguma coisa diferente? Cansaço, ganho de peso, intestino preso, queda de cabelo? Não, nada disso. Estou me sentindo muito bem. Que bom. E o trabalho, como está? Corrida. Eu sou professora. Final de ano é aquela correria de provas. Mas em janeiro eu vou viajar para o litoral com a minha irmã. Já está tudo marcado. Ótimo, merecido. Você tem outro problema de saúde? Não, só a tireoide mesmo. Toma algum outro remédio? Nenhum outro. Alergia a medicamento? Não tenho nenhuma alergia. Na sua família alguém tem problema de saúde? Minha mãe também tem hipotireoidismo e o meu pai é diabético. Você fuma? Nunca fumei. E bebida alcoólica? Só socialmente, uma taça de vinho de vez em quando. Faz atividade física? Faço pilates duas vezes por semana. Ah, doutora, outra coisa. Eu comprei um aparelho de pressão para minha mãe e aproveitei para medir a minha. Deu 12 por 8. Está ótimo. Vamos conferir aqui também. Vou falar em voz alta o que eu for medindo. Pressão arterial de 122 por 78. Frequência cardíaca de 72. Peso de 64 quilos. Altura de 1 metro e 62. Tireoide palpável sem nódulos. Ausculta cardíaca e pulmonar sem alterações. Tudo certo. Então? Tudo certo. Seu hipotireoidismo está controlado e você não tem queixas. Vou manter a levotiroxina na mesma dose, 75 microgramas por dia. E já faço a receita para 6 meses. Vou pedir o TSH e o T4 livre para conferir a dose. E também glicemia de jejum e colesterol, porque o seu pai é diabético. Continue tomando o remédio em jejum, meia hora antes do café, e mantenha o pilates. Quando os exames ficarem prontos, você me traz. Combinado. Muito obrigada, doutora. Boas festas. Para você também. Boa viagem.",
+  "resposta_bruta": "{\"identificacao\":{\"nome\":\"Mariana Costa Ferreira\",\"idade\":\"46 anos\",\"sexo\":\"Feminino\",\"estado_civil\":\"Divorciada\",\"naturalidade_procedencia\":\"Nascida em Belo Horizonte, mora em Juiz de Fora há 15 anos\",\"relator\":\"Paciente\"},\"subjetivo\":{\"queixa_principal\":\"Renovar receita do remédio da tireoide\",\"tempo_sintoma\":null,\"historia_doenca_atual\":\"Paciente refere diagnóstico de hipotireoidismo há 6 anos, em uso de medicação, estando controlado. Nega sintomas como cansaço, ganho de peso, intestino preso ou queda de cabelo. Relata estar se sentindo muito bem.\",\"antecedentes_pessoais\":\"Hipotireoidismo (diagnosticado há cerca de 6 anos)\",\"medicamentos_em_uso\":\"Levotiroxina 75 microgramas em jejum todo dia de manhã\",\"alergias\":\"Nega alergias\",\"historia_familiar\":\"Mãe com hipotireoidismo e pai diabético\",\"habitos_de_vida\":\"Nega tabagismo. Etilismo social (uma taça de vinho de vez em quando). Atividade física: pilates duas vezes por semana.\"},\"objetivo\":{\"sinais_vitais\":\"Pressão arterial de 122 por 78 mmHg, Frequência cardíaca de 72 bpm, Peso de 64 quilos, Altura de 1,62 m\",\"exame_fisico\":\"Tireoide palpável sem nódulos. Ausculta cardíaca e pulmonar sem alterações.\",\"exames_complementares\":null},\"avaliacao\":{\"hipoteses_diagnosticas\":\"Hipotireoidismo controlado\"},\"plano\":{\"conduta\":\"Manter levotiroxina na dose de 75 microgramas por dia.\",\"prescricoes\":\"Levotiroxina 75 microgramas/dia (receita para 6 meses).\",\"exames_solicitados\":\"TSH, T4 livre, glicemia de jejum e colesterol.\",\"orientacoes_e_encaminhamentos\":\"Manter uso do remédio em jejum, meia hora antes do café da manhã. Manter pilates. Retornar com o resultado dos exames.\"}}",
+  "prontuario": {
+    "identificacao": {
+      "nome": "Mariana Costa Ferreira",
+      "idade": "46 anos",
+      "sexo": "Feminino",
+      "estado_civil": "Divorciada",
+      "naturalidade_procedencia": "Nascida em Belo Horizonte, mora em Juiz de Fora há 15 anos",
+      "relator": "Paciente"
+    },
+    "subjetivo": {
+      "queixa_principal": "Renovar receita do remédio da tireoide",
+      "tempo_sintoma": null,
+      "historia_doenca_atual": "Paciente refere diagnóstico de hipotireoidismo há 6 anos, em uso de medicação, estando controlado. Nega sintomas como cansaço, ganho de peso, intestino preso ou queda de cabelo. Relata estar se sentindo muito bem.",
+      "antecedentes_pessoais": "Hipotireoidismo (diagnosticado há cerca de 6 anos)",
+      "medicamentos_em_uso": "Levotiroxina 75 microgramas em jejum todo dia de manhã",
+      "alergias": "Nega alergias",
+      "historia_familiar": "Mãe com hipotireoidismo e pai diabético",
+      "habitos_de_vida": "Nega tabagismo. Etilismo social (uma taça de vinho de vez em quando). Atividade física: pilates duas vezes por semana."
+    },
+    "objetivo": {
+      "sinais_vitais": "Pressão arterial de 122 por 78 mmHg, Frequência cardíaca de 72 bpm, Peso de 64 quilos, Altura de 1,62 m",
+      "exame_fisico": "Tireoide palpável sem nódulos. Ausculta cardíaca e pulmonar sem alterações.",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Hipotireoidismo controlado"
+    },
+    "plano": {
+      "conduta": "Manter levotiroxina na dose de 75 microgramas por dia.",
+      "prescricoes": "Levotiroxina 75 microgramas/dia (receita para 6 meses).",
+      "exames_solicitados": "TSH, T4 livre, glicemia de jejum e colesterol.",
+      "orientacoes_e_encaminhamentos": "Manter uso do remédio em jejum, meia hora antes do café da manhã. Manter pilates. Retornar com o resultado dos exames."
+    }
+  },
+  "json_valido": true,
+  "esquema_valido": true,
+  "duracao_audio_s": 188.1999969482422,
+  "t_transcricao_s": 10.533562600030564,
+  "t_extracao_s": 12.174246199894696,
+  "t_total_s": 22.70780879992526,
+  "tentativas_transcricao": 1,
+  "tentativas_extracao": 1,
+  "erro": ""
+}

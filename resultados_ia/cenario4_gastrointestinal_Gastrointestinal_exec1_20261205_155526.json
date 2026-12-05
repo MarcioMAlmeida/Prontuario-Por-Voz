@@ -1,0 +1,80 @@
+{
+  "metricas": {
+    "data_hora": "2026-12-05T15:55:26",
+    "arquivo": "cenario4_gastrointestinal.mp3",
+    "cenario": "Gastrointestinal",
+    "execucao": 1,
+    "modelo_asr": "whisper-1",
+    "modelo_llm": "gemini-3.6-flash",
+    "duracao_audio_s": 206.06,
+    "t_transcricao_s": 11.97,
+    "t_extracao_s": 51.43,
+    "t_total_s": 63.4,
+    "rtf": 0.308,
+    "wer": 0.062,
+    "json_valido": "Sim",
+    "esquema_valido": "Sim",
+    "campos_preenchidos": 20,
+    "campos_total": 22,
+    "tentativas_transcricao": 1,
+    "tentativas_extracao": 2,
+    "erro": "",
+    "campos_corretos": "",
+    "campos_parciais": "",
+    "campos_incorretos": "",
+    "campos_omitidos": "",
+    "fatos_gabarito": "",
+    "fatos_presentes": "",
+    "alucinacoes_maiores": "",
+    "alucinacoes_menores": "",
+    "omissoes_maiores": "",
+    "omissoes_menores": "",
+    "erros_de_transcricao": "",
+    "observacoes": ""
+  },
+  "transcricao": "Bom dia. Pode sentar. Eu sou a doutora Helena. Qual é o seu nome? Fernanda Oliveira Rocha. Esse é o meu marido, o Rafael. Bom dia, doutora. Bom dia. Fernanda, quantos anos você tem? Trinta e quatro. Vocês são casados? Somos, há cinco anos. E vocês moram onde? Moramos aqui em Juiz de Fora, mas eu sou de Santos Dumont. O que está acontecendo? Doutora, eu estou péssima. Desde anteontem eu estou com diarreia, vomitando e com muita dor na barriga. Como é essa diarreia? Quantas vezes por dia? Umas oito vezes ontem. É bem líquida. Tem sangue ou muco nas fezes? Não vi sangue, não. E os vômitos? Vomitei umas quatro vezes ontem. Hoje, só uma vez, de manhã. Ela também teve febre ontem à noite, doutora. Eu medi e deu trinta e sete e oito. E a dor na barriga, como é? É uma cólica, vai e volta, mais em volta do umbigo. Melhora um pouco depois que eu vou ao banheiro. Vocês sabem o que pode ter causado? A gente acha que foi o almoço de domingo. Comemos num restaurante de frutos do mar. Eu também tive diarreia na segunda, mas foi mais leve. Já passou. Entendi. Fernanda, você tem conseguido beber água? Pouco, porque tudo que eu tomo parece que volta. Estou com muita sede e a boca seca. Tontura quando levanta? Um pouco, sim. Você tem algum problema de saúde? Não, eu sou saudável. Toma algum remédio? Só o anticoncepcional. E tomei um remédio para vômito que tinha em casa, a ondansetrona, ontem à noite. Tem alergia a algum medicamento? Tenho alergia à dipirona. Na família, alguém tem doença do intestino? Que eu saiba, não. Você fuma ou bebe? Não fumo. Bebo pouco, só em festa. Certo. Vou te examinar e vou falando o que eu encontro. Temperatura de 37,5. Pressão arterial de 105 por 65. Frequência cardíaca de 104. Mucosas secas, desidratação leve. Abdomen com ruídos aumentados, doloroso difusamente a palpação, sem sinais de irritação peritonial. Fernanda, o mais provável é uma gastroenterite aguda, uma infecção intestinal, provavelmente pela comida do restaurante. Você está um pouco desidratada. Vou receitar soro de reidratação oral. Tomem pequenos goles, várias vezes ao dia, e um copo a mais depois de cada evacuação. Pode tomar onda ansetrona, 4mg até de 8 em 8 horas se tiver enjoo. Para febre e a dor, paracetamol, já que você tem alergia de pirona. Não precisa de antibiótico por enquanto. Se aparecer sangue nas fezes, febre alta, se você não conseguir beber nada ou ficar muito tonta, volte imediatamente. Ela pode comer normal? Pode comida leve, em pequenas quantidades. Evite gordura e leite por alguns dias. E vou dar um atestado de 3 dias para ela. Obrigada. De Tora.",
+  "resposta_bruta": "{\"identificacao\":{\"nome\":\"Fernanda Oliveira Rocha\",\"idade\":\"34 anos\",\"sexo\":\"Feminino\",\"estado_civil\":\"Casada\",\"naturalidade_procedencia\":\"Natural de Santos Dumont, reside em Juiz de Fora\",\"relator\":\"Paciente (com relatos complementares do marido, Rafael)\"},\"subjetivo\":{\"queixa_principal\":\"Diarreia, vômitos e dor na barriga\",\"tempo_sintoma\":\"Desde anteontem\",\"historia_doenca_atual\":\"Paciente relata início dos sintomas há dois dias, apresentando diarreia líquida (cerca de 8 episódios no dia anterior, sem presença visível de sangue), vômitos (4 episódios no dia anterior e 1 pela manhã no dia da consulta) e dor abdominal em cólica periumbilical que melhora após evacuar. Marido relatou febre de 37,8 °C aferida na noite anterior. Paciente refere sede intensa, boca seca, tontura ao se levantar e dificuldade para ingerir líquidos por vômitos. Suspeitam de intoxicação por frutos do mar consumidos no almoço de domingo. Marido também apresentou diarreia leve na segunda-feira, já resolvida.\",\"antecedentes_pessoais\":\"Nega doenças prévias (refere ser saudável).\",\"medicamentos_em_uso\":\"Uso regular de anticoncepcional. Uso pontual de ondansetrona na noite anterior.\",\"alergias\":\"Alergia à dipirona\",\"historia_familiar\":\"Nega histórico familiar de doença do intestino.\",\"habitos_de_vida\":\"Nega tabagismo. Etilismo social (bebe pouco, apenas em festas).\"},\"objetivo\":{\"sinais_vitais\":\"Temperatura: 37,5 °C; PA: 105x65 mmHg; FC: 104 bpm.\",\"exame_fisico\":\"Mucosas secas, desidratação leve. Abdômen com ruídos aumentados, doloroso difusamente à palpação, sem sinais de irritação peritoneal.\",\"exames_complementares\":null},\"avaliacao\":{\"hipoteses_diagnosticas\":\"Gastroenterite aguda (infecção intestinal); desidratação leve.\"},\"plano\":{\"conduta\":\"Orientações quanto à reidratação oral, sintomáticos, dieta leve e emissão de atestado médico por 3 dias.\",\"prescricoes\":\"Soro de reidratação oral (tomar em pequenos goles várias vezes ao dia e um copo a mais após cada evacuação); Ondansetrona 4 mg até de 8 em 8 horas em caso de enjoo; Paracetamol para febre e dor.\",\"exames_solicitados\":null,\"orientacoes_e_encaminhamentos\":\"Alimentação leve em pequenas quantidades, evitando gorduras e leite por alguns dias. Retorno imediato se apresentar sangue nas fezes, febre alta, impossibilidade de ingerir líquidos ou tontura intensa. Atestado médico de 3 dias concedido.\"}}",
+  "prontuario": {
+    "identificacao": {
+      "nome": "Fernanda Oliveira Rocha",
+      "idade": "34 anos",
+      "sexo": "Feminino",
+      "estado_civil": "Casada",
+      "naturalidade_procedencia": "Natural de Santos Dumont, reside em Juiz de Fora",
+      "relator": "Paciente (com relatos complementares do marido, Rafael)"
+    },
+    "subjetivo": {
+      "queixa_principal": "Diarreia, vômitos e dor na barriga",
+      "tempo_sintoma": "Desde anteontem",
+      "historia_doenca_atual": "Paciente relata início dos sintomas há dois dias, apresentando diarreia líquida (cerca de 8 episódios no dia anterior, sem presença visível de sangue), vômitos (4 episódios no dia anterior e 1 pela manhã no dia da consulta) e dor abdominal em cólica periumbilical que melhora após evacuar. Marido relatou febre de 37,8 °C aferida na noite anterior. Paciente refere sede intensa, boca seca, tontura ao se levantar e dificuldade para ingerir líquidos por vômitos. Suspeitam de intoxicação por frutos do mar consumidos no almoço de domingo. Marido também apresentou diarreia leve na segunda-feira, já resolvida.",
+      "antecedentes_pessoais": "Nega doenças prévias (refere ser saudável).",
+      "medicamentos_em_uso": "Uso regular de anticoncepcional. Uso pontual de ondansetrona na noite anterior.",
+      "alergias": "Alergia à dipirona",
+      "historia_familiar": "Nega histórico familiar de doença do intestino.",
+      "habitos_de_vida": "Nega tabagismo. Etilismo social (bebe pouco, apenas em festas)."
+    },
+    "objetivo": {
+      "sinais_vitais": "Temperatura: 37,5 °C; PA: 105x65 mmHg; FC: 104 bpm.",
+      "exame_fisico": "Mucosas secas, desidratação leve. Abdômen com ruídos aumentados, doloroso difusamente à palpação, sem sinais de irritação peritoneal.",
+      "exames_complementares": null
+    },
+    "avaliacao": {
+      "hipoteses_diagnosticas": "Gastroenterite aguda (infecção intestinal); desidratação leve."
+    },
+    "plano": {
+      "conduta": "Orientações quanto à reidratação oral, sintomáticos, dieta leve e emissão de atestado médico por 3 dias.",
+      "prescricoes": "Soro de reidratação oral (tomar em pequenos goles várias vezes ao dia e um copo a mais após cada evacuação); Ondansetrona 4 mg até de 8 em 8 horas em caso de enjoo; Paracetamol para febre e dor.",
+      "exames_solicitados": null,
+      "orientacoes_e_encaminhamentos": "Alimentação leve em pequenas quantidades, evitando gorduras e leite por alguns dias. Retorno imediato se apresentar sangue nas fezes, febre alta, impossibilidade de ingerir líquidos ou tontura intensa. Atestado médico de 3 dias concedido."
+    }
+  },
+  "json_valido": true,
+  "esquema_valido": true,
+  "duracao_audio_s": 206.05999755859375,
+  "t_transcricao_s": 11.96722360001877,
+  "t_extracao_s": 51.42829950002488,
+  "t_total_s": 63.39552310004365,
+  "tentativas_transcricao": 1,
+  "tentativas_extracao": 2,
+  "erro": ""
+}
